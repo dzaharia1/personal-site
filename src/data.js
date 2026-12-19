@@ -6,6 +6,7 @@ export const projects = [
     description: "a motorized tabletop arrow that points at migrating whales, flights, satellites, planets, or anything else you name.",
     longDescription: "a motorized tabletop arrow in new york that points at migrating whales, live flights, satellites, planets, NYC subway trains, earthquakes, or anything else you name via gemini—tilting down through the earth when a target is below the horizon. driven by a raspberry pi with dual stepper motors in a 3D-printed housing, paired with a react web app and firebase backend.",
     images: [
+      "/projects/pointoscope/pointoscope-hero.jpeg",
       "/projects/pointoscope/1-pointoscope-in-situ.JPG",
       "/projects/pointoscope/2-pointoscope-gallery.jpg",
       "/projects/pointoscope/2-1-pointoscope-section-view-elevation.png",
