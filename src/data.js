@@ -207,6 +207,8 @@ export const projects = [
     slug: "apollopanel",
     description: "control your home while you're pretending you're an astronaut",
     images: [
+      "/projects/apollopanel/apollo-panel-hero.jpg",
+      "/projects/apollopanel/apollo-panel-front.jpg",
       "/projects/apollopanel/PXL_20240102_220039450.jpg",
       "/projects/apollopanel/PXL_20240104_034450642.jpg",
       "/projects/apollopanel/PXL_20240111_002053891.jpg",
