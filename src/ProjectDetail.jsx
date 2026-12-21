@@ -100,7 +100,7 @@ const ProjectImage = styled.img`
   height: auto;
   display: block;
   position: relative;
-  z-index: 10000;
+  z-index: 1000000;
   cursor: pointer;
 `;
 
@@ -109,7 +109,7 @@ const ProjectVideo = styled.video`
   height: auto;
   display: block;
   position: relative;
-  z-index: 10000;
+  z-index: 1000000;
   cursor: pointer;
   transition: opacity 0.2s;
 
@@ -128,7 +128,7 @@ const LightboxOverlay = styled.div`
   display: flex;
   align-items: center;
   justify-content: center;
-  z-index: 1000000;
+  z-index: 1000010;
   padding: 20px;
   touch-action: none;
   user-select: none;

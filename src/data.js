@@ -28,22 +28,21 @@ export const projects = [
     description: "track your meals by analyzing and logging their glycemic impact",
     longDescription: "Analyze photos or descriptions of meals and use the USDA nutritional database to determine their macronutrient contents. then estimate their glycemic impact to help motivate and log healthy carbohydrate intake",
     images: [
-      "/projects/secretlycandy/01-02-home-daily.png",
-      "/projects/secretlycandy/04-04a-home-weekly.png",
-      "/projects/secretlycandy/05-home-monthly.png",
-      "/projects/secretlycandy/06-07-report.png",
-      "/projects/secretlycandy/08-09-report.png",
-      "/projects/secretlycandy/10-.png"
+      "/projects/secretlycandy/01-home-and-prompt.png",
+      "/projects/secretlycandy/02-historical-graphs.png",
+      "/projects/secretlycandy/03-meal-negative-and-not-candy.png",
+      "/projects/secretlycandy/04-meal-secretly-candy.png"
     ],
     year: 2026,
-    categories: ["utility", "AI"]
+    categories: ["tools", "AI"]
   },
   {
     title: "hangar",
     href: "https://github.com/dzaharia1/Hangar",
+    previewImage: "https://raw.githubusercontent.com/dzaharia1/Hangar/main/screenshot.png",
     description: "a native macOS app to orchestrate and monitor my firebase app deployments",
     year: 2026,
-    categories: ["utility"]
+    categories: ["tools"]
   },
   {
     title: "secretly candy",
@@ -55,41 +54,36 @@ export const projects = [
       "/projects/secretlycandy/ARCHIVE/details2.png"
     ],
     year: 2026,
-    categories: ["utility", "AI"]
+    categories: ["tools", "AI"]
   },
   {
     title: "PhotoPrint",
     href: "https://github.com/dzaharia1/PhotoPrintApp",
+    previewImage: "https://raw.githubusercontent.com/dzaharia1/PhotoPrintApp/main/apppreview.png",
     description: "batch print photos on a canon pro-100 printer",
     year: 2026,
-    categories: ["utility"]
+    categories: ["tools"]
   },
   {
     title: "space weather dashboard",
     href: "https://auroras.adanmade.app",
+    previewImage: "/projects/previews/auroras.png",
     description: "check live and historical solar wind speeds, aurora probabilities and solar activity",
     year: 2026,
-    categories: ["astronomy", "play"]
+    categories: ["astronomy"]
   },
   {
     title: "studio internet monitor",
     href: "https://studio-internet-study.fcc.lol",
+    previewImage: "/projects/previews/studio-internet.jpg",
     description: "a graph to monitor my makerspace's unreliable internet",
     year: 2026,
-    categories: ["utility"]
-  },
-  {
-    title: "poetry cam app",
-    slug: "poetrycamapp",
-    href: "https://poetrycam.adanmade.app",
-    images: ["/projects/poetrycamapp/menu.png", "/projects/poetrycamapp/sketch.png"],
-    description: "browse the verses you saw the world through",
-    year: 2026,
-    categories: ["AI", "play"]
+    categories: ["tools"]
   },
   {
     title: "poetry cam",
     slug: "poetrycam",
+    href: "https://poetrycam.adanmade.app",
     description: "see the world in verse",
     images: [
       "/projects/poetrycam/poetry-cam-poem.jpg",
@@ -112,6 +106,8 @@ export const projects = [
       "/projects/poetrycam/P5060453.png",
       "/projects/poetrycam/P5060456.png",
       "/projects/poetrycam/P5060547.png",
+      "/projects/poetrycamapp/menu.png",
+      "/projects/poetrycamapp/sketch.png",
       
     ],
     year: 2026,
@@ -130,13 +126,16 @@ export const projects = [
     title: "ir remote",
     description: "control devices via infrared with home assistant",
     year: 2025,
-    categories: ["utility", "home automation"]
+    categories: ["tools", "home automation"]
   },
   {
     title: "desktop panel",
     slug: "desktoppanel",
     description: "screenless desktop home automation dashboard",
     images: [
+      "/projects/desktoppanel/PXL_20240320_222214725.jpg",
+      "/projects/desktoppanel/PXL_20240320_222200223.jpg",
+      "/projects/desktoppanel/PXL_20240320_222013388.jpg",
       "/projects/desktoppanel/PXL_20240223_022814428.jpg",
       "/projects/desktoppanel/PXL_20240223_022819347.MP.jpg",
       "/projects/desktoppanel/PXL_20240226_015430558.MP.jpg",
@@ -149,26 +148,24 @@ export const projects = [
       "/projects/desktoppanel/PXL_20240301_022620727.jpg",
       "/projects/desktoppanel/PXL_20240320_144417029.jpg",
       "/projects/desktoppanel/PXL_20240320_220936886.jpg",
-      "/projects/desktoppanel/PXL_20240320_221300486.jpg",
-      "/projects/desktoppanel/PXL_20240320_222013388.jpg",
-      "/projects/desktoppanel/PXL_20240320_222200223.jpg",
-      "/projects/desktoppanel/PXL_20240320_222214725.jpg"
+      "/projects/desktoppanel/PXL_20240320_221300486.jpg"
     ],
     year: 2025,
-    categories: ["utility", "play", "home automation"]
+    categories: ["tools", "home automation"]
   },
   {
     title: "satellite map",
     href: "https://satellite-map.adanmade.app",
+    previewImage: "/projects/previews/satellite-map.jpg",
     description: "lay back and watch the satellites orbiting above your head. e-ink optimized.",
     year: 2025,
-    categories: ["astronomy", "utility"]
+    categories: ["astronomy"]
   },
   {
     title: "martian os",
     description: "a control panel for me and my fiance",
     year: 2025,
-    categories: ["utility"]
+    categories: ["tools", "home automation"]
   },
   {
     title: "martians on air",
@@ -185,27 +182,29 @@ export const projects = [
     ],
     description: "my fiance and i know when the other is on a work call",
     year: 2025,
-    categories: ["utility", "play"]
+    categories: ["tools", "play"]
   },
   {
     title: "spanish coach",
     href: "https://spanish.adanmade.app",
+    previewImage: "/projects/previews/spanish-coach.jpg",
     description: "translate between english and latin american spanish- but with explanations",
     year: 2025,
-    categories: ["utility"]
+    categories: ["tools"]
   },
   {
     title: "macropad",
     description: "a dedicated hotkey pad for my favorite apps",
     year: 2025,
-    categories: ["utility", "play"]
+    categories: ["tools", "play"]
   },
   {
     title: "intake form",
     href: "https://intake.fcc.lol",
+    previewImage: "/projects/previews/intake-form.jpg",
     description: "friends can submit project ideas to me and my friends",
     year: 2025,
-    categories: ["utility"]
+    categories: ["tools"]
   },
   {
     title: "apollo panel",
@@ -222,25 +221,28 @@ export const projects = [
       "/projects/apollopanel/cad.png"
     ],
     year: 2024,
-    categories: ["utility", "home automation"]
+    categories: ["tools", "home automation"]
   },
   {
     title: "subway sign",
+    previewImage: "/projects/previews/subway-sign.png",
     description: "glance at upcoming subway arrivals",
     year: 2024,
-    categories: ["utility"]
+    categories: ["tools", "home automation"]
   },
   {
     title: "motor thermostat",
     slug: "motorthermostat",
     description: "control the hvac unit by turning its knob",
-    images: ["/projects/motorthermostat/PXL_20230310_151734761.jpg",
+    images: [
+      "/projects/motorthermostat/PXL_20230321_131245710.jpg",
+      "/projects/motorthermostat/PXL_20230321_131257676.jpg",
+      "/projects/motorthermostat/PXL_20230310_151734761.jpg",
       "/projects/motorthermostat/PXL_20230310_211552008.jpg",
       "/projects/motorthermostat/diagram.png",
       "/projects/motorthermostat/PXL_20230321_131320684.jpg",
-      "/projects/motorthermostat/PXL_20230321_131245710.jpg",
-      "/projects/motorthermostat/PXL_20230321_131257676.jpg",],
+    ],
     year: 2023,
-    categories: ["utility", "home automation"]
+    categories: ["tools", "home automation"]
   }
 ];
