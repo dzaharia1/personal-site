@@ -19,7 +19,7 @@ export const projects = [
       "/projects/pointoscope/8-pointoscope-elevation-gear.jpg"
     ],
     year: 2026,
-    categories: ["astronomy", "play", "AI"]
+    categories: ["astronomy", "play", "AI", "physical"]
   },
   {
     title: "secretly candy 2.0",
@@ -89,8 +89,8 @@ export const projects = [
       "/projects/poetrycam/poetry-cam-poem.jpg",
       "/projects/poetrycam/poetry-cam-park.jpg",
       "/projects/poetrycam/poetry-cam-hero.jpg",
-      "/projects/poetrycam/poetry-cam-case-closed.jpg",
       "/projects/poetrycam/poetry-cam-case-open.jpg",
+      "/projects/poetrycam/poetry-cam-case-closed.jpg",
       "/projects/poetrycam/P5060508.png",
       "/projects/poetrycam/P5060489.png",
       "/projects/poetrycam/P5060495.png",
@@ -111,7 +111,7 @@ export const projects = [
       
     ],
     year: 2026,
-    categories: ["AI", "play"]
+    categories: ["AI", "play", "physical"]
   },
   {
     title: "champagne's midnight meow",
@@ -151,7 +151,7 @@ export const projects = [
       "/projects/desktoppanel/PXL_20240320_221300486.jpg"
     ],
     year: 2025,
-    categories: ["tools", "home automation"]
+    categories: ["tools", "home automation", "physical"]
   },
   {
     title: "satellite map",
@@ -163,9 +163,17 @@ export const projects = [
   },
   {
     title: "martian os",
+    slug: "martianos",
     description: "a control panel for me and my fiance",
+    images: [
+      "/projects/martianos/martian-os-desk.jpg",
+      "/projects/martianos/martian-os-studio.jpg",
+      "/projects/martianos/martian-os-pointoscope.png",
+      "/projects/martianos/martian-os-home-assistant.jpg",
+      "/projects/martianos/martian-os-winter.jpg"
+    ],
     year: 2025,
-    categories: ["tools", "home automation"]
+    categories: ["tools", "home automation", "physical"]
   },
   {
     title: "martians on air",
@@ -196,7 +204,7 @@ export const projects = [
     title: "macropad",
     description: "a dedicated hotkey pad for my favorite apps",
     year: 2025,
-    categories: ["tools", "play"]
+    categories: ["tools", "play", "physical"]
   },
   {
     title: "intake form",
@@ -221,14 +229,14 @@ export const projects = [
       "/projects/apollopanel/cad.png"
     ],
     year: 2024,
-    categories: ["tools", "home automation"]
+    categories: ["tools", "home automation", "physical"]
   },
   {
     title: "subway sign",
     previewImage: "/projects/previews/subway-sign.png",
     description: "glance at upcoming subway arrivals",
     year: 2024,
-    categories: ["tools", "home automation"]
+    categories: ["tools", "home automation", "physical"]
   },
   {
     title: "motor thermostat",
@@ -243,6 +251,6 @@ export const projects = [
       "/projects/motorthermostat/PXL_20230321_131320684.jpg",
     ],
     year: 2023,
-    categories: ["tools", "home automation"]
+    categories: ["tools", "home automation", "physical"]
   }
 ];
