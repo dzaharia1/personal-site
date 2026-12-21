@@ -8,9 +8,15 @@ export const projects = [
     images: [
       "/projects/pointoscope/pointoscope-hero.jpeg",
       "/projects/pointoscope/1-pointoscope-in-situ.JPG",
-      "/projects/pointoscope/2-pointoscope-gallery.jpg",
       "/projects/pointoscope/2-1-pointoscope-section-view-elevation.png",
       "/projects/pointoscope/2-2-pointoscope-section-view-azimuth.png",
+      "/projects/pointoscope/pointoscope-app-celestial.jpg",
+      "/projects/pointoscope/pointoscope-app-satellites-map.jpg",
+      "/projects/pointoscope/pointoscope-app-satellites-list.jpg",
+      "/projects/pointoscope/pointoscope-app-migrations.jpg",
+      "/projects/pointoscope/pointoscope-app-geography.jpg",
+      "/projects/pointoscope/pointoscope-app-flights.jpg",
+      "/projects/pointoscope/2-pointoscope-gallery.jpg",
       "/projects/pointoscope/3-pointoscope-prototype.jpg",
       "/projects/pointoscope/4-pointoscope-mounting-plate.jpg",
       "/projects/pointoscope/5-pointoscope-mounting-plate-populated.jpg",
@@ -202,7 +208,14 @@ export const projects = [
   },
   {
     title: "macropad",
+    slug: "macropad",
     description: "a dedicated hotkey pad for my favorite apps",
+    images: [
+      "/projects/macropad/macropad-angle.jpg",
+      "/projects/macropad/macropad-top.jpg",
+      "/projects/macropad/macropad-cad-assembled.jpg",
+      "/projects/macropad/macropad-cad-internals.jpg"
+    ],
     year: 2025,
     categories: ["tools", "play", "physical"]
   },
