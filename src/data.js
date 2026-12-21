@@ -95,6 +95,8 @@ export const projects = [
       "/projects/poetrycam/poetry-cam-poem.jpg",
       "/projects/poetrycam/poetry-cam-park.jpg",
       "/projects/poetrycam/poetry-cam-hero.jpg",
+      "/projects/poetrycam/poetry-cam-case-closed.jpg",
+      "/projects/poetrycam/poetry-cam-case-open.jpg",
       "/projects/poetrycam/P5060508.png",
       "/projects/poetrycam/P5060489.png",
       "/projects/poetrycam/P5060495.png",
