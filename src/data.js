@@ -168,9 +168,9 @@ export const projects = [
     images: [
       "/projects/martianos/martian-os-desk.jpg",
       "/projects/martianos/martian-os-studio.jpg",
-      "/projects/martianos/martian-os-pointoscope.png",
       "/projects/martianos/martian-os-home-assistant.jpg",
-      "/projects/martianos/martian-os-winter.jpg"
+      "/projects/martianos/martian-os-winter.jpg",
+      "/projects/martianos/martian-os-pointoscope.png"
     ],
     year: 2025,
     categories: ["tools", "home automation", "physical"]
